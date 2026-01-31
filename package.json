@@ -1,0 +1,16 @@
+{
+  "name": "caz-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Resy reservation release time tracker for downtown Manhattan",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "scrape": "cd server && node src/scraper.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+server/data/restaurants.json
+server/data/scrape-meta.json
+*.log
+.DS_Store
