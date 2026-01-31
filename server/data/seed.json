@@ -12,13 +12,14 @@
     "resy_url": "https://resy.com/cities/ny/don-angie",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 97
   },
   {
     "id": 1002,
@@ -33,13 +34,14 @@
     "resy_url": "https://resy.com/cities/ny/i-sodi",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 30,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 95
   },
   {
     "id": 1003,
@@ -54,13 +56,14 @@
     "resy_url": "https://resy.com/cities/ny/via-carota",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 96
   },
   {
     "id": 1004,
@@ -75,13 +78,14 @@
     "resy_url": "https://resy.com/cities/ny/l-artusi",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 86
   },
   {
     "id": 1005,
@@ -96,13 +100,14 @@
     "resy_url": "https://resy.com/cities/ny/4-charles-prime-rib",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 93
   },
   {
     "id": 1006,
@@ -117,13 +122,14 @@
     "resy_url": "https://resy.com/cities/ny/tatiana-by-kwame-onwuachi",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 21,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 94
   },
   {
     "id": 1007,
@@ -138,13 +144,14 @@
     "resy_url": "https://resy.com/cities/ny/dame",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 14,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 91
   },
   {
     "id": 1008,
@@ -159,13 +166,14 @@
     "resy_url": "https://resy.com/cities/ny/the-musket-room",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 21,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 80
   },
   {
     "id": 1009,
@@ -180,13 +188,14 @@
     "resy_url": "https://resy.com/cities/ny/claud",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 75
   },
   {
     "id": 1010,
@@ -201,13 +210,14 @@
     "resy_url": "https://resy.com/cities/ny/cote",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 92
   },
   {
     "id": 1011,
@@ -222,13 +232,14 @@
     "resy_url": "https://resy.com/cities/ny/atomix",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 98
   },
   {
     "id": 1012,
@@ -243,13 +254,14 @@
     "resy_url": "https://resy.com/cities/ny/semma",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 30,
       "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 79
   },
   {
     "id": 1013,
@@ -270,7 +282,8 @@
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 62
   },
   {
     "id": 1014,
@@ -285,13 +298,14 @@
     "resy_url": "https://resy.com/cities/ny/bonnie-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 78
   },
   {
     "id": 1015,
@@ -306,13 +320,14 @@
     "resy_url": "https://resy.com/cities/ny/ernesto-s",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 77
   },
   {
     "id": 1016,
@@ -327,13 +342,14 @@
     "resy_url": "https://resy.com/cities/ny/laser-wolf",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 82
   },
   {
     "id": 1017,
@@ -354,7 +370,8 @@
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 78
   },
   {
     "id": 1018,
@@ -369,13 +386,14 @@
     "resy_url": "https://resy.com/cities/ny/reverence",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 76
   },
   {
     "id": 1019,
@@ -390,13 +408,14 @@
     "resy_url": "https://resy.com/cities/ny/carbone",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 99
   },
   {
     "id": 1020,
@@ -412,12 +431,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "11:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 96
   },
   {
     "id": 1021,
@@ -432,13 +452,14 @@
     "resy_url": "https://resy.com/cities/ny/estela",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 80
   },
   {
     "id": 1022,
@@ -454,12 +475,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 83
   },
   {
     "id": 1023,
@@ -474,13 +496,14 @@
     "resy_url": "https://resy.com/cities/ny/balthazar",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 89
   },
   {
     "id": 1024,
@@ -495,13 +518,14 @@
     "resy_url": "https://resy.com/cities/ny/the-odeon",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 65
   },
   {
     "id": 1025,
@@ -517,12 +541,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 82
   },
   {
     "id": 1026,
@@ -537,13 +562,14 @@
     "resy_url": "https://resy.com/cities/ny/le-coucou",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 93
   },
   {
     "id": 1027,
@@ -558,13 +584,14 @@
     "resy_url": "https://resy.com/cities/ny/frenchette",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 85
   },
   {
     "id": 1028,
@@ -579,13 +606,14 @@
     "resy_url": "https://resy.com/cities/ny/gramercy-tavern",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 28,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 87
   },
   {
     "id": 1029,
@@ -600,13 +628,14 @@
     "resy_url": "https://resy.com/cities/ny/eleven-madison-park",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 100
   },
   {
     "id": 1030,
@@ -622,12 +651,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 79
   },
   {
     "id": 1031,
@@ -642,13 +672,14 @@
     "resy_url": "https://resy.com/cities/ny/wildair",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 76
   },
   {
     "id": 1032,
@@ -663,13 +694,14 @@
     "resy_url": "https://resy.com/cities/ny/llama-inn",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 21,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 63
   },
   {
     "id": 1033,
@@ -684,13 +716,14 @@
     "resy_url": "https://resy.com/cities/ny/dhamaka",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 21,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 90
   },
   {
     "id": 1034,
@@ -705,13 +738,14 @@
     "resy_url": "https://resy.com/cities/ny/forsythia",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 21,
       "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 60
   },
   {
     "id": 1035,
@@ -727,12 +761,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 63
   },
   {
     "id": 1036,
@@ -748,12 +783,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 64
   },
   {
     "id": 1037,
@@ -768,13 +804,14 @@
     "resy_url": "https://resy.com/cities/ny/lilia",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 28,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 94
   },
   {
     "id": 1038,
@@ -789,13 +826,14 @@
     "resy_url": "https://resy.com/cities/ny/misi",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 78
   },
   {
     "id": 1039,
@@ -810,13 +848,14 @@
     "resy_url": "https://resy.com/cities/ny/wenwen",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "11:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 58
   },
   {
     "id": 1040,
@@ -831,13 +870,14 @@
     "resy_url": "https://resy.com/cities/ny/the-four-horsemen",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 82
   },
   {
     "id": 1041,
@@ -852,13 +892,14 @@
     "resy_url": "https://resy.com/cities/ny/rezdora",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 84
   },
   {
     "id": 1042,
@@ -874,12 +915,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "09:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 79
   },
   {
     "id": 1043,
@@ -895,12 +937,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "00:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1044,
@@ -915,13 +958,14 @@
     "resy_url": "https://resy.com/cities/ny/le-rock",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 65
   },
   {
     "id": 1045,
@@ -936,13 +980,14 @@
     "resy_url": "https://resy.com/cities/ny/crown-shy",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 90
   },
   {
     "id": 1046,
@@ -957,13 +1002,14 @@
     "resy_url": "https://resy.com/cities/ny/ci-siamo",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 80
   },
   {
     "id": 1047,
@@ -979,12 +1025,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "00:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 57
   },
   {
     "id": 1048,
@@ -1005,7 +1052,8 @@
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 66
   },
   {
     "id": 1049,
@@ -1020,13 +1068,14 @@
     "resy_url": "https://resy.com/cities/ny/shukette",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 77
   },
   {
     "id": 1050,
@@ -1042,12 +1091,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "known_pattern"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 81
   },
   {
     "id": 1051,
@@ -1063,12 +1113,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 88
   },
   {
     "id": 1052,
@@ -1083,13 +1134,14 @@
     "resy_url": "https://resy.com/cities/ny/gotham",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 61
   },
   {
     "id": 1053,
@@ -1105,12 +1157,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 83
   },
   {
     "id": 1054,
@@ -1125,13 +1178,14 @@
     "resy_url": "https://resy.com/cities/ny/minetta-tavern",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 84
   },
   {
     "id": 1055,
@@ -1146,13 +1200,14 @@
     "resy_url": "https://resy.com/cities/ny/zz-s-clam-bar",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 95
   },
   {
     "id": 1056,
@@ -1168,12 +1223,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "00:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 92
   },
   {
     "id": 1057,
@@ -1188,13 +1244,14 @@
     "resy_url": "https://resy.com/cities/ny/wallse",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1058,
@@ -1209,13 +1266,14 @@
     "resy_url": "https://resy.com/cities/ny/the-spotted-pig",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1059,
@@ -1230,13 +1288,14 @@
     "resy_url": "https://resy.com/cities/ny/mary-s-fish-camp",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 28,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 62
   },
   {
     "id": 1060,
@@ -1251,13 +1310,14 @@
     "resy_url": "https://resy.com/cities/ny/buvette",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 28,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 68
   },
   {
     "id": 1061,
@@ -1272,13 +1332,14 @@
     "resy_url": "https://resy.com/cities/ny/jeffrey-s-grocery",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 21,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1062,
@@ -1293,13 +1354,14 @@
     "resy_url": "https://resy.com/cities/ny/waverly-inn",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 63
   },
   {
     "id": 1063,
@@ -1314,13 +1376,14 @@
     "resy_url": "https://resy.com/cities/ny/the-loyal",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1064,
@@ -1335,13 +1398,14 @@
     "resy_url": "https://resy.com/cities/ny/redfarm",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 80
   },
   {
     "id": 1065,
@@ -1356,13 +1420,14 @@
     "resy_url": "https://resy.com/cities/ny/olio-e-piu",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "12:00",
+      "days_ahead": 21,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 59
   },
   {
     "id": 1066,
@@ -1378,12 +1443,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 58
   },
   {
     "id": 1067,
@@ -1398,13 +1464,14 @@
     "resy_url": "https://resy.com/cities/ny/nami-nori",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 77
   },
   {
     "id": 1068,
@@ -1419,13 +1486,14 @@
     "resy_url": "https://resy.com/cities/ny/en-japanese-brasserie",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 57
   },
   {
     "id": 1069,
@@ -1440,13 +1508,14 @@
     "resy_url": "https://resy.com/cities/ny/bar-pisellino",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 78
   },
   {
     "id": 1070,
@@ -1461,13 +1530,14 @@
     "resy_url": "https://resy.com/cities/ny/corner-bistro",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 28,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1071,
@@ -1482,13 +1552,14 @@
     "resy_url": "https://resy.com/cities/ny/caf-cluny",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 60
   },
   {
     "id": 1072,
@@ -1503,13 +1574,14 @@
     "resy_url": "https://resy.com/cities/ny/jack-s-wife-freda",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 30,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 67
   },
   {
     "id": 1073,
@@ -1524,13 +1596,14 @@
     "resy_url": "https://resy.com/cities/ny/the-dutch",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 66
   },
   {
     "id": 1074,
@@ -1545,13 +1618,14 @@
     "resy_url": "https://resy.com/cities/ny/aquagrill",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 62
   },
   {
     "id": 1075,
@@ -1566,13 +1640,14 @@
     "resy_url": "https://resy.com/cities/ny/sadelle-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 21,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 79
   },
   {
     "id": 1076,
@@ -1587,13 +1662,14 @@
     "resy_url": "https://resy.com/cities/ny/fanelli-caf",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1077,
@@ -1608,13 +1684,14 @@
     "resy_url": "https://resy.com/cities/ny/emilio-s-ballato",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 14,
       "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 64
   },
   {
     "id": 1078,
@@ -1630,12 +1707,13 @@
     "images": null,
     "release": {
       "days_ahead": 21,
-      "release_time": "10:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 63
   },
   {
     "id": 1079,
@@ -1650,13 +1728,14 @@
     "resy_url": "https://resy.com/cities/ny/the-butcher-s-daughter",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1080,
@@ -1671,13 +1750,14 @@
     "resy_url": "https://resy.com/cities/ny/rubirosa",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 81
   },
   {
     "id": 1081,
@@ -1693,12 +1773,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 60
   },
   {
     "id": 1082,
@@ -1714,12 +1795,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 55
   },
   {
     "id": 1083,
@@ -1734,13 +1816,14 @@
     "resy_url": "https://resy.com/cities/ny/public-hotel",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1084,
@@ -1755,13 +1838,14 @@
     "resy_url": "https://resy.com/cities/ny/lovely-day",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1085,
@@ -1776,13 +1860,14 @@
     "resy_url": "https://resy.com/cities/ny/momofuku-ko",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 91
   },
   {
     "id": 1086,
@@ -1797,13 +1882,14 @@
     "resy_url": "https://resy.com/cities/ny/momofuku-noodle-bar",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 65
   },
   {
     "id": 1087,
@@ -1819,12 +1905,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 64
   },
   {
     "id": 1088,
@@ -1839,13 +1926,14 @@
     "resy_url": "https://resy.com/cities/ny/ippudo",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 66
   },
   {
     "id": 1089,
@@ -1860,13 +1948,14 @@
     "resy_url": "https://resy.com/cities/ny/takashi",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1090,
@@ -1881,13 +1970,14 @@
     "resy_url": "https://resy.com/cities/ny/russ-daughters-cafe",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1091,
@@ -1908,7 +1998,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1092,
@@ -1924,12 +2015,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "11:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1093,
@@ -1944,13 +2036,14 @@
     "resy_url": "https://resy.com/cities/ny/dirty-french",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 21,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1094,
@@ -1965,13 +2058,14 @@
     "resy_url": "https://resy.com/cities/ny/mr-donahue-s",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1095,
@@ -1986,13 +2080,14 @@
     "resy_url": "https://resy.com/cities/ny/mission-chinese-food",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1096,
@@ -2007,13 +2102,14 @@
     "resy_url": "https://resy.com/cities/ny/cervo-s",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 21,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1097,
@@ -2028,13 +2124,14 @@
     "resy_url": "https://resy.com/cities/ny/kopitiam",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1098,
@@ -2049,13 +2146,14 @@
     "resy_url": "https://resy.com/cities/ny/wu-s-wonton-king",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1099,
@@ -2070,13 +2168,14 @@
     "resy_url": "https://resy.com/cities/ny/nom-wah-tea-parlor",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1100,
@@ -2091,13 +2190,14 @@
     "resy_url": "https://resy.com/cities/ny/joe-s-shanghai",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1101,
@@ -2112,13 +2212,14 @@
     "resy_url": "https://resy.com/cities/ny/great-ny-noodletown",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 28,
       "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1102,
@@ -2134,12 +2235,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "09:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1103,
@@ -2154,13 +2256,14 @@
     "resy_url": "https://resy.com/cities/ny/xian-famous-foods",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1104,
@@ -2175,13 +2278,14 @@
     "resy_url": "https://resy.com/cities/ny/jing-fong",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1105,
@@ -2196,13 +2300,14 @@
     "resy_url": "https://resy.com/cities/ny/peking-duck-house",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1106,
@@ -2217,13 +2322,14 @@
     "resy_url": "https://resy.com/cities/ny/nobu-downtown",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1107,
@@ -2239,12 +2345,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1108,
@@ -2259,13 +2366,14 @@
     "resy_url": "https://resy.com/cities/ny/atera",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 51
   },
   {
     "id": 1109,
@@ -2280,13 +2388,14 @@
     "resy_url": "https://resy.com/cities/ny/b-tard",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 21,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1110,
@@ -2301,13 +2410,14 @@
     "resy_url": "https://resy.com/cities/ny/tiny-s-the-bar-upstairs",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1111,
@@ -2322,13 +2432,14 @@
     "resy_url": "https://resy.com/cities/ny/petrarca-cucina-e-vino",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1112,
@@ -2343,13 +2454,14 @@
     "resy_url": "https://resy.com/cities/ny/marc-forgione",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1113,
@@ -2365,12 +2477,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1114,
@@ -2386,12 +2499,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1115,
@@ -2406,13 +2520,14 @@
     "resy_url": "https://resy.com/cities/ny/bubby-s",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 7,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1116,
@@ -2427,13 +2542,14 @@
     "resy_url": "https://resy.com/cities/ny/augustine",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1117,
@@ -2449,12 +2565,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "00:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1118,
@@ -2470,12 +2587,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1119,
@@ -2490,13 +2608,14 @@
     "resy_url": "https://resy.com/cities/ny/the-fulton",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1120,
@@ -2511,13 +2630,14 @@
     "resy_url": "https://resy.com/cities/ny/pier-a-harbor-house",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1121,
@@ -2532,13 +2652,14 @@
     "resy_url": "https://resy.com/cities/ny/el-vez",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1122,
@@ -2559,7 +2680,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1123,
@@ -2580,7 +2702,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1124,
@@ -2595,13 +2718,14 @@
     "resy_url": "https://resy.com/cities/ny/blue-ribbon-sushi",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1125,
@@ -2616,13 +2740,14 @@
     "resy_url": "https://resy.com/cities/ny/mercer-kitchen",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1126,
@@ -2637,13 +2762,14 @@
     "resy_url": "https://resy.com/cities/ny/cipriani-downtown",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1127,
@@ -2658,13 +2784,14 @@
     "resy_url": "https://resy.com/cities/ny/mamo",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1128,
@@ -2685,7 +2812,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1129,
@@ -2700,13 +2828,14 @@
     "resy_url": "https://resy.com/cities/ny/navy",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1130,
@@ -2722,12 +2851,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "11:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1131,
@@ -2742,13 +2872,14 @@
     "resy_url": "https://resy.com/cities/ny/uncle-boons",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1132,
@@ -2763,13 +2894,14 @@
     "resy_url": "https://resy.com/cities/ny/pasquale-jones",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1133,
@@ -2784,13 +2916,14 @@
     "resy_url": "https://resy.com/cities/ny/the-nines",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1134,
@@ -2806,12 +2939,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "00:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1135,
@@ -2826,13 +2960,14 @@
     "resy_url": "https://resy.com/cities/ny/il-buco-alimentari",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1136,
@@ -2847,13 +2982,14 @@
     "resy_url": "https://resy.com/cities/ny/bohemian",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1137,
@@ -2869,12 +3005,13 @@
     "images": null,
     "release": {
       "days_ahead": 28,
-      "release_time": "12:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1138,
@@ -2889,13 +3026,14 @@
     "resy_url": "https://resy.com/cities/ny/acme",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1139,
@@ -2911,12 +3049,13 @@
     "images": null,
     "release": {
       "days_ahead": 28,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1140,
@@ -2931,13 +3070,14 @@
     "resy_url": "https://resy.com/cities/ny/bondst",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1141,
@@ -2952,13 +3092,14 @@
     "resy_url": "https://resy.com/cities/ny/abc-kitchen",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1142,
@@ -2973,13 +3114,14 @@
     "resy_url": "https://resy.com/cities/ny/abc-cocina",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 28,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1143,
@@ -2995,12 +3137,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "11:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1144,
@@ -3016,12 +3159,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "00:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1145,
@@ -3042,7 +3186,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1146,
@@ -3057,13 +3202,14 @@
     "resy_url": "https://resy.com/cities/ny/maialino",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 28,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1147,
@@ -3078,13 +3224,14 @@
     "resy_url": "https://resy.com/cities/ny/casa-mono",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1148,
@@ -3099,13 +3246,14 @@
     "resy_url": "https://resy.com/cities/ny/upland",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1149,
@@ -3120,13 +3268,14 @@
     "resy_url": "https://resy.com/cities/ny/scarpetta",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1150,
@@ -3141,13 +3290,14 @@
     "resy_url": "https://resy.com/cities/ny/the-nomad-restaurant",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1151,
@@ -3163,12 +3313,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1152,
@@ -3189,7 +3340,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1153,
@@ -3204,13 +3356,14 @@
     "resy_url": "https://resy.com/cities/ny/bhatti-indian-grill",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "00:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1154,
@@ -3225,13 +3378,14 @@
     "resy_url": "https://resy.com/cities/ny/hanjan",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1155,
@@ -3247,12 +3401,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "11:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 50
   },
   {
     "id": 1156,
@@ -3273,7 +3428,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1157,
@@ -3294,7 +3450,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1158,
@@ -3309,13 +3466,14 @@
     "resy_url": "https://resy.com/cities/ny/the-simone",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1159,
@@ -3330,13 +3488,14 @@
     "resy_url": "https://resy.com/cities/ny/veronika",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1160,
@@ -3351,13 +3510,14 @@
     "resy_url": "https://resy.com/cities/ny/the-smith",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1161,
@@ -3372,13 +3532,14 @@
     "resy_url": "https://resy.com/cities/ny/dbgb-kitchen-and-bar",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 7,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1162,
@@ -3394,12 +3555,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "12:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1163,
@@ -3414,13 +3576,14 @@
     "resy_url": "https://resy.com/cities/ny/sushi-dojo",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 7,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1164,
@@ -3435,13 +3598,14 @@
     "resy_url": "https://resy.com/cities/ny/hanoi-house",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "11:00",
+      "days_ahead": 21,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1165,
@@ -3456,13 +3620,14 @@
     "resy_url": "https://resy.com/cities/ny/veselka",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1166,
@@ -3477,13 +3642,14 @@
     "resy_url": "https://resy.com/cities/ny/prune",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1167,
@@ -3498,13 +3664,14 @@
     "resy_url": "https://resy.com/cities/ny/hearth",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1168,
@@ -3519,13 +3686,14 @@
     "resy_url": "https://resy.com/cities/ny/yuba",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1169,
@@ -3541,12 +3709,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1170,
@@ -3562,12 +3731,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1171,
@@ -3582,13 +3752,14 @@
     "resy_url": "https://resy.com/cities/ny/fat-radish",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1172,
@@ -3603,13 +3774,14 @@
     "resy_url": "https://resy.com/cities/ny/pig-and-khao",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1173,
@@ -3624,13 +3796,14 @@
     "resy_url": "https://resy.com/cities/ny/black-seed-bagels",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1174,
@@ -3645,13 +3818,14 @@
     "resy_url": "https://resy.com/cities/ny/lil-frankie-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 28,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1175,
@@ -3667,12 +3841,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "11:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1176,
@@ -3687,13 +3862,14 @@
     "resy_url": "https://resy.com/cities/ny/kafana",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "10:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1177,
@@ -3708,13 +3884,14 @@
     "resy_url": "https://resy.com/cities/ny/root-bone",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1178,
@@ -3729,13 +3906,14 @@
     "resy_url": "https://resy.com/cities/ny/sobaya",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1179,
@@ -3750,13 +3928,14 @@
     "resy_url": "https://resy.com/cities/ny/sugarfish",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 21,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1180,
@@ -3771,13 +3950,14 @@
     "resy_url": "https://resy.com/cities/ny/the-grill",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1181,
@@ -3792,13 +3972,14 @@
     "resy_url": "https://resy.com/cities/ny/boqueria",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1182,
@@ -3814,12 +3995,13 @@
     "images": null,
     "release": {
       "days_ahead": 21,
-      "release_time": "12:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1183,
@@ -3835,12 +4017,13 @@
     "images": null,
     "release": {
       "days_ahead": 21,
-      "release_time": "10:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1184,
@@ -3855,13 +4038,14 @@
     "resy_url": "https://resy.com/cities/ny/catch",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1185,
@@ -3876,13 +4060,14 @@
     "resy_url": "https://resy.com/cities/ny/stk-downtown",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1186,
@@ -3898,12 +4083,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1187,
@@ -3918,13 +4104,14 @@
     "resy_url": "https://resy.com/cities/ny/tao-downtown",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1188,
@@ -3939,13 +4126,14 @@
     "resy_url": "https://resy.com/cities/ny/la-pecora-bianca",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1189,
@@ -3960,13 +4148,14 @@
     "resy_url": "https://resy.com/cities/ny/hav-mar",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 30,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1190,
@@ -3981,13 +4170,14 @@
     "resy_url": "https://resy.com/cities/ny/the-standard-grill",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1191,
@@ -4003,12 +4193,13 @@
     "images": null,
     "release": {
       "days_ahead": 21,
-      "release_time": "11:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1192,
@@ -4024,12 +4215,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "11:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1193,
@@ -4044,13 +4236,14 @@
     "resy_url": "https://resy.com/cities/ny/tipsy-scoop",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 30,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1194,
@@ -4065,13 +4258,14 @@
     "resy_url": "https://resy.com/cities/ny/eataly-flatiron",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1195,
@@ -4086,13 +4280,14 @@
     "resy_url": "https://resy.com/cities/ny/marta",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1196,
@@ -4108,12 +4303,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1197,
@@ -4129,12 +4325,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "09:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1198,
@@ -4155,7 +4352,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1199,
@@ -4170,13 +4368,14 @@
     "resy_url": "https://resy.com/cities/ny/the-beatrice-inn",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1200,
@@ -4191,13 +4390,14 @@
     "resy_url": "https://resy.com/cities/ny/alta",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1201,
@@ -4212,13 +4412,14 @@
     "resy_url": "https://resy.com/cities/ny/bar-pitti",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1202,
@@ -4233,13 +4434,14 @@
     "resy_url": "https://resy.com/cities/ny/murray-s-cheese-bar",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1203,
@@ -4255,12 +4457,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "12:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1204,
@@ -4275,13 +4478,14 @@
     "resy_url": "https://resy.com/cities/ny/le-turtle",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1205,
@@ -4296,13 +4500,14 @@
     "resy_url": "https://resy.com/cities/ny/cecconi-s-dumbo",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1206,
@@ -4317,13 +4522,14 @@
     "resy_url": "https://resy.com/cities/ny/stone-street-tavern",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 43
   },
   {
     "id": 1207,
@@ -4338,13 +4544,14 @@
     "resy_url": "https://resy.com/cities/ny/porto-5",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 30,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1208,
@@ -4359,13 +4566,14 @@
     "resy_url": "https://resy.com/cities/ny/delmonico-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 21,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1209,
@@ -4380,13 +4588,14 @@
     "resy_url": "https://resy.com/cities/ny/harry-s-cafe-steak",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1210,
@@ -4401,13 +4610,14 @@
     "resy_url": "https://resy.com/cities/ny/north-end-grill",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1211,
@@ -4422,13 +4632,14 @@
     "resy_url": "https://resy.com/cities/ny/khe-yo",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1212,
@@ -4443,13 +4654,14 @@
     "resy_url": "https://resy.com/cities/ny/rosella",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 30,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1213,
@@ -4470,7 +4682,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1214,
@@ -4491,7 +4704,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1215,
@@ -4506,13 +4720,14 @@
     "resy_url": "https://resy.com/cities/ny/takahachi",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1216,
@@ -4527,13 +4742,14 @@
     "resy_url": "https://resy.com/cities/ny/walker-s",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 30,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 43
   },
   {
     "id": 1217,
@@ -4548,13 +4764,14 @@
     "resy_url": "https://resy.com/cities/ny/gran-morsi",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1218,
@@ -4575,7 +4792,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1219,
@@ -4590,13 +4808,14 @@
     "resy_url": "https://resy.com/cities/ny/white-street",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1220,
@@ -4611,13 +4830,14 @@
     "resy_url": "https://resy.com/cities/ny/kazunori",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1221,
@@ -4632,13 +4852,14 @@
     "resy_url": "https://resy.com/cities/ny/sushi-by-bou",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1222,
@@ -4653,13 +4874,14 @@
     "resy_url": "https://resy.com/cities/ny/ai-fiori",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1223,
@@ -4674,13 +4896,14 @@
     "resy_url": "https://resy.com/cities/ny/the-clocktower",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1224,
@@ -4696,12 +4919,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "11:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1225,
@@ -4717,12 +4941,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1226,
@@ -4737,13 +4962,14 @@
     "resy_url": "https://resy.com/cities/ny/bouley-at-home",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1227,
@@ -4758,13 +4984,14 @@
     "resy_url": "https://resy.com/cities/ny/giorgio-s-of-gramercy",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1228,
@@ -4779,13 +5006,14 @@
     "resy_url": "https://resy.com/cities/ny/cho-dang-gol",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1229,
@@ -4806,7 +5034,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1230,
@@ -4821,13 +5050,14 @@
     "resy_url": "https://resy.com/cities/ny/otto-enoteca",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 30,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1231,
@@ -4842,13 +5072,14 @@
     "resy_url": "https://resy.com/cities/ny/shuko",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 50
   },
   {
     "id": 1232,
@@ -4863,13 +5094,14 @@
     "resy_url": "https://resy.com/cities/ny/saul",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 28,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1233,
@@ -4885,12 +5117,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1234,
@@ -4905,13 +5138,14 @@
     "resy_url": "https://resy.com/cities/ny/b-h-dairy",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1235,
@@ -4932,7 +5166,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1236,
@@ -4947,13 +5182,14 @@
     "resy_url": "https://resy.com/cities/ny/cho-oishi",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1237,
@@ -4969,12 +5205,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1238,
@@ -4989,13 +5226,14 @@
     "resy_url": "https://resy.com/cities/ny/tsukimi",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1239,
@@ -5010,13 +5248,14 @@
     "resy_url": "https://resy.com/cities/ny/nix",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1240,
@@ -5032,12 +5271,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 43
   },
   {
     "id": 1241,
@@ -5052,13 +5292,14 @@
     "resy_url": "https://resy.com/cities/ny/caf-mogador",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 7,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1242,
@@ -5073,13 +5314,14 @@
     "resy_url": "https://resy.com/cities/ny/zum-schneider",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 28,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1243,
@@ -5094,13 +5336,14 @@
     "resy_url": "https://resy.com/cities/ny/motorino",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1244,
@@ -5115,13 +5358,14 @@
     "resy_url": "https://resy.com/cities/ny/john-s-of-12th-street",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1245,
@@ -5136,13 +5380,14 @@
     "resy_url": "https://resy.com/cities/ny/huertas",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1246,
@@ -5157,13 +5402,14 @@
     "resy_url": "https://resy.com/cities/ny/tuome",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1247,
@@ -5178,13 +5424,14 @@
     "resy_url": "https://resy.com/cities/ny/king",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1248,
@@ -5200,12 +5447,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "00:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1249,
@@ -5220,13 +5468,14 @@
     "resy_url": "https://resy.com/cities/ny/palma",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1250,
@@ -5247,7 +5496,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1251,
@@ -5262,13 +5512,14 @@
     "resy_url": "https://resy.com/cities/ny/moustache",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1252,
@@ -5289,7 +5540,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1253,
@@ -5304,13 +5556,14 @@
     "resy_url": "https://resy.com/cities/ny/the-marrow",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1254,
@@ -5331,7 +5584,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1255,
@@ -5346,13 +5600,14 @@
     "resy_url": "https://resy.com/cities/ny/one-if-by-land-two-if-by-sea",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1256,
@@ -5368,12 +5623,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1257,
@@ -5389,12 +5645,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "00:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1258,
@@ -5409,13 +5666,14 @@
     "resy_url": "https://resy.com/cities/ny/omen-azen",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 14,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1259,
@@ -5436,7 +5694,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1260,
@@ -5451,13 +5710,14 @@
     "resy_url": "https://resy.com/cities/ny/spring-natural-kitchen",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 28,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1261,
@@ -5478,7 +5738,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1262,
@@ -5493,13 +5754,14 @@
     "resy_url": "https://resy.com/cities/ny/major-food-group-at-dirty-french",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 28,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1263,
@@ -5514,13 +5776,14 @@
     "resy_url": "https://resy.com/cities/ny/bowery-meat-company",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 28,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1264,
@@ -5535,13 +5798,14 @@
     "resy_url": "https://resy.com/cities/ny/avant-garden",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1265,
@@ -5556,13 +5820,14 @@
     "resy_url": "https://resy.com/cities/ny/wayla",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1266,
@@ -5577,13 +5842,14 @@
     "resy_url": "https://resy.com/cities/ny/ivan-ramen",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1267,
@@ -5598,13 +5864,14 @@
     "resy_url": "https://resy.com/cities/ny/speedy-romeo",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1268,
@@ -5619,13 +5886,14 @@
     "resy_url": "https://resy.com/cities/ny/freemans",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1269,
@@ -5641,12 +5909,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1270,
@@ -5661,13 +5930,14 @@
     "resy_url": "https://resy.com/cities/ny/noreetuh",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1271,
@@ -5683,12 +5953,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1272,
@@ -5703,13 +5974,14 @@
     "resy_url": "https://resy.com/cities/ny/sunday-in-brooklyn",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1273,
@@ -5725,12 +5997,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "11:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1274,
@@ -5746,12 +6019,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1275,
@@ -5766,13 +6040,14 @@
     "resy_url": "https://resy.com/cities/ny/txikito",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1276,
@@ -5787,13 +6062,14 @@
     "resy_url": "https://resy.com/cities/ny/salinas",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1277,
@@ -5808,13 +6084,14 @@
     "resy_url": "https://resy.com/cities/ny/cull-pistol",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1278,
@@ -5829,13 +6106,14 @@
     "resy_url": "https://resy.com/cities/ny/la-sirena",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1279,
@@ -5851,12 +6129,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1280,
@@ -5871,13 +6150,14 @@
     "resy_url": "https://resy.com/cities/ny/santina",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1281,
@@ -5892,13 +6172,14 @@
     "resy_url": "https://resy.com/cities/ny/untitled",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1282,
@@ -5914,12 +6195,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1283,
@@ -5940,7 +6222,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1284,
@@ -5956,12 +6239,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "10:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1285,
@@ -5976,13 +6260,14 @@
     "resy_url": "https://resy.com/cities/ny/los-tacos-no-1",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1286,
@@ -5997,13 +6282,14 @@
     "resy_url": "https://resy.com/cities/ny/friedman-s",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "10:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1287,
@@ -6018,13 +6304,14 @@
     "resy_url": "https://resy.com/cities/ny/gyu-kaku",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1288,
@@ -6040,12 +6327,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1289,
@@ -6061,12 +6349,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1290,
@@ -6081,13 +6370,14 @@
     "resy_url": "https://resy.com/cities/ny/mottola",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1291,
@@ -6102,13 +6392,14 @@
     "resy_url": "https://resy.com/cities/ny/di-an-di",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "00:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1292,
@@ -6124,12 +6415,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1293,
@@ -6145,12 +6437,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1294,
@@ -6165,13 +6458,14 @@
     "resy_url": "https://resy.com/cities/ny/dimes",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1295,
@@ -6187,12 +6481,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1296,
@@ -6207,13 +6502,14 @@
     "resy_url": "https://resy.com/cities/ny/kiki-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1297,
@@ -6228,13 +6524,14 @@
     "resy_url": "https://resy.com/cities/ny/samurai-mama",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1298,
@@ -6249,13 +6546,14 @@
     "resy_url": "https://resy.com/cities/ny/nha-trang-one",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1299,
@@ -6271,12 +6569,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "10:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1300,
@@ -6291,13 +6590,14 @@
     "resy_url": "https://resy.com/cities/ny/da-nico",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1301,
@@ -6312,13 +6612,14 @@
     "resy_url": "https://resy.com/cities/ny/ferrara",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1302,
@@ -6334,12 +6635,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "11:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1303,
@@ -6355,12 +6657,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1304,
@@ -6375,13 +6678,14 @@
     "resy_url": "https://resy.com/cities/ny/thai-villa",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1305,
@@ -6396,13 +6700,14 @@
     "resy_url": "https://resy.com/cities/ny/ichiran",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1306,
@@ -6417,13 +6722,14 @@
     "resy_url": "https://resy.com/cities/ny/raku",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1307,
@@ -6438,13 +6744,14 @@
     "resy_url": "https://resy.com/cities/ny/minca",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1308,
@@ -6459,13 +6766,14 @@
     "resy_url": "https://resy.com/cities/ny/s-mac",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1309,
@@ -6480,13 +6788,14 @@
     "resy_url": "https://resy.com/cities/ny/veniero-s",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1310,
@@ -6502,12 +6811,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 43
   },
   {
     "id": 1311,
@@ -6523,12 +6833,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1312,
@@ -6543,13 +6854,14 @@
     "resy_url": "https://resy.com/cities/ny/bond-45",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 30,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1313,
@@ -6564,13 +6876,14 @@
     "resy_url": "https://resy.com/cities/ny/basta-pasta",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1314,
@@ -6585,13 +6898,14 @@
     "resy_url": "https://resy.com/cities/ny/trattoria-il-mulino",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1315,
@@ -6607,12 +6921,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 50
   },
   {
     "id": 1316,
@@ -6627,13 +6942,14 @@
     "resy_url": "https://resy.com/cities/ny/sripraphai",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1317,
@@ -6648,13 +6964,14 @@
     "resy_url": "https://resy.com/cities/ny/marseille",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1318,
@@ -6675,7 +6992,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1319,
@@ -6691,12 +7009,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 50
   },
   {
     "id": 1320,
@@ -6711,13 +7030,14 @@
     "resy_url": "https://resy.com/cities/ny/benno",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1321,
@@ -6732,13 +7052,14 @@
     "resy_url": "https://resy.com/cities/ny/sushi-ginza-onodera",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1322,
@@ -6753,13 +7074,14 @@
     "resy_url": "https://resy.com/cities/ny/oxalis",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1323,
@@ -6774,13 +7096,14 @@
     "resy_url": "https://resy.com/cities/ny/lore",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 7,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1324,
@@ -6795,13 +7118,14 @@
     "resy_url": "https://resy.com/cities/ny/raclette",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1325,
@@ -6816,13 +7140,14 @@
     "resy_url": "https://resy.com/cities/ny/soothr",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1326,
@@ -6837,13 +7162,14 @@
     "resy_url": "https://resy.com/cities/ny/cha-cha-matcha",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 21,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1327,
@@ -6859,12 +7185,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "11:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1328,
@@ -6879,13 +7206,14 @@
     "resy_url": "https://resy.com/cities/ny/llama-san",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 50
   },
   {
     "id": 1329,
@@ -6901,12 +7229,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "09:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 51
   },
   {
     "id": 1330,
@@ -6921,13 +7250,14 @@
     "resy_url": "https://resy.com/cities/ny/le-bernardin",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "10:00",
+      "days_ahead": 30,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 53
   },
   {
     "id": 1331,
@@ -6942,13 +7272,14 @@
     "resy_url": "https://resy.com/cities/ny/chefs-club",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1332,
@@ -6963,13 +7294,14 @@
     "resy_url": "https://resy.com/cities/ny/kimika",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1333,
@@ -6984,13 +7316,14 @@
     "resy_url": "https://resy.com/cities/ny/shion-69-leonard-st",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 51
   },
   {
     "id": 1334,
@@ -7005,13 +7338,14 @@
     "resy_url": "https://resy.com/cities/ny/honeybrains",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1335,
@@ -7026,13 +7360,14 @@
     "resy_url": "https://resy.com/cities/ny/pinch-chinese",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1336,
@@ -7047,13 +7382,14 @@
     "resy_url": "https://resy.com/cities/ny/nishi",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1337,
@@ -7068,13 +7404,14 @@
     "resy_url": "https://resy.com/cities/ny/legacy-records",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1338,
@@ -7090,12 +7427,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1339,
@@ -7116,7 +7454,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1340,
@@ -7131,13 +7470,14 @@
     "resy_url": "https://resy.com/cities/ny/loring-place",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1341,
@@ -7152,13 +7492,14 @@
     "resy_url": "https://resy.com/cities/ny/virginia-s",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1342,
@@ -7173,13 +7514,14 @@
     "resy_url": "https://resy.com/cities/ny/porsena",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 30,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1343,
@@ -7194,13 +7536,14 @@
     "resy_url": "https://resy.com/cities/ny/tim-ho-wan",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1344,
@@ -7215,13 +7558,14 @@
     "resy_url": "https://resy.com/cities/ny/bianca",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1345,
@@ -7236,13 +7580,14 @@
     "resy_url": "https://resy.com/cities/ny/gran-electrica",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1346,
@@ -7257,13 +7602,14 @@
     "resy_url": "https://resy.com/cities/ny/seamore-s",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1347,
@@ -7279,12 +7625,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1348,
@@ -7299,13 +7646,14 @@
     "resy_url": "https://resy.com/cities/ny/wau",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1349,
@@ -7320,13 +7668,14 @@
     "resy_url": "https://resy.com/cities/ny/don-wago",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1350,
@@ -7341,13 +7690,14 @@
     "resy_url": "https://resy.com/cities/ny/jua",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 28,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1351,
@@ -7362,13 +7712,14 @@
     "resy_url": "https://resy.com/cities/ny/nonono",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1352,
@@ -7389,7 +7740,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1353,
@@ -7404,13 +7756,14 @@
     "resy_url": "https://resy.com/cities/ny/raf-s",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 21,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1354,
@@ -7425,13 +7778,14 @@
     "resy_url": "https://resy.com/cities/ny/soba-totto",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1355,
@@ -7446,13 +7800,14 @@
     "resy_url": "https://resy.com/cities/ny/strip-house",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1356,
@@ -7468,12 +7823,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "00:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1357,
@@ -7488,13 +7844,14 @@
     "resy_url": "https://resy.com/cities/ny/ho-foods",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1358,
@@ -7510,12 +7867,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1359,
@@ -7530,13 +7888,14 @@
     "resy_url": "https://resy.com/cities/ny/okonomi",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 14,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1360,
@@ -7552,12 +7911,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "09:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1361,
@@ -7573,12 +7933,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1362,
@@ -7593,13 +7954,14 @@
     "resy_url": "https://resy.com/cities/ny/bar-primi",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "00:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1363,
@@ -7614,13 +7976,14 @@
     "resy_url": "https://resy.com/cities/ny/ruby-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1364,
@@ -7635,13 +7998,14 @@
     "resy_url": "https://resy.com/cities/ny/the-butcher-s-daughter-soho",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1365,
@@ -7656,13 +8020,14 @@
     "resy_url": "https://resy.com/cities/ny/gran-tivoli",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1366,
@@ -7677,13 +8042,14 @@
     "resy_url": "https://resy.com/cities/ny/el-rey-coffee-bar",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1367,
@@ -7698,13 +8064,14 @@
     "resy_url": "https://resy.com/cities/ny/alta-calidad",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 7,
       "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1368,
@@ -7719,13 +8086,14 @@
     "resy_url": "https://resy.com/cities/ny/shu-jiao-fu-zhou",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1369,
@@ -7740,13 +8108,14 @@
     "resy_url": "https://resy.com/cities/ny/shanghai-asian-cuisine",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1370,
@@ -7761,13 +8130,14 @@
     "resy_url": "https://resy.com/cities/ny/ping-s-seafood",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1371,
@@ -7783,12 +8153,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1372,
@@ -7803,13 +8174,14 @@
     "resy_url": "https://resy.com/cities/ny/buddha-bodai",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1373,
@@ -7825,12 +8197,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1374,
@@ -7845,13 +8218,14 @@
     "resy_url": "https://resy.com/cities/ny/dagon",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 30,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1375,
@@ -7872,7 +8246,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1376,
@@ -7888,12 +8263,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1377,
@@ -7914,7 +8290,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 49
   },
   {
     "id": 1378,
@@ -7929,13 +8306,14 @@
     "resy_url": "https://resy.com/cities/ny/claro",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1379,
@@ -7950,13 +8328,14 @@
     "resy_url": "https://resy.com/cities/ny/cafe-luxembourg",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1380,
@@ -7971,13 +8350,14 @@
     "resy_url": "https://resy.com/cities/ny/mr-brodsky",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1381,
@@ -7993,12 +8373,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1382,
@@ -8013,13 +8394,14 @@
     "resy_url": "https://resy.com/cities/ny/tiny-fork",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "10:00",
+      "days_ahead": 30,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1383,
@@ -8040,7 +8422,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1384,
@@ -8055,13 +8438,14 @@
     "resy_url": "https://resy.com/cities/ny/saigon-shack",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1385,
@@ -8076,13 +8460,14 @@
     "resy_url": "https://resy.com/cities/ny/tetsu",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1386,
@@ -8097,13 +8482,14 @@
     "resy_url": "https://resy.com/cities/ny/cafe-habana",
     "images": null,
     "release": {
-      "days_ahead": 30,
+      "days_ahead": 14,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1387,
@@ -8118,13 +8504,14 @@
     "resy_url": "https://resy.com/cities/ny/black-tap",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1388,
@@ -8140,12 +8527,13 @@
     "images": null,
     "release": {
       "days_ahead": 21,
-      "release_time": "09:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1389,
@@ -8160,13 +8548,14 @@
     "resy_url": "https://resy.com/cities/ny/morgenstern-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1390,
@@ -8181,13 +8570,14 @@
     "resy_url": "https://resy.com/cities/ny/sweet-chick",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1391,
@@ -8202,13 +8592,14 @@
     "resy_url": "https://resy.com/cities/ny/han-dynasty",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1392,
@@ -8223,13 +8614,14 @@
     "resy_url": "https://resy.com/cities/ny/sushi-on-jones",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1393,
@@ -8245,12 +8637,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1394,
@@ -8266,12 +8659,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "11:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1395,
@@ -8286,13 +8680,14 @@
     "resy_url": "https://resy.com/cities/ny/little-tong-noodle-shop",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1396,
@@ -8307,13 +8702,14 @@
     "resy_url": "https://resy.com/cities/ny/momofuku-nishi",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1397,
@@ -8328,13 +8724,14 @@
     "resy_url": "https://resy.com/cities/ny/sugar-fish",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 21,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1398,
@@ -8349,13 +8746,14 @@
     "resy_url": "https://resy.com/cities/ny/night-music",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1399,
@@ -8370,13 +8768,14 @@
     "resy_url": "https://resy.com/cities/ny/fiaschetteria-pistoia",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1400,
@@ -8391,13 +8790,14 @@
     "resy_url": "https://resy.com/cities/ny/odo",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 50
   },
   {
     "id": 1401,
@@ -8412,13 +8812,14 @@
     "resy_url": "https://resy.com/cities/ny/joomak-banjum",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 28,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1402,
@@ -8433,13 +8834,14 @@
     "resy_url": "https://resy.com/cities/ny/bad-roman",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1403,
@@ -8454,13 +8856,14 @@
     "resy_url": "https://resy.com/cities/ny/tatiana-s",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "11:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1404,
@@ -8475,13 +8878,14 @@
     "resy_url": "https://resy.com/cities/ny/noda",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1405,
@@ -8496,13 +8900,14 @@
     "resy_url": "https://resy.com/cities/ny/momoya-chelsea",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1406,
@@ -8518,12 +8923,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1407,
@@ -8538,13 +8944,14 @@
     "resy_url": "https://resy.com/cities/ny/kokomo",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1408,
@@ -8560,12 +8967,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "09:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1409,
@@ -8580,13 +8988,14 @@
     "resy_url": "https://resy.com/cities/ny/lolo-s-seafood-shack",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1410,
@@ -8601,13 +9010,14 @@
     "resy_url": "https://resy.com/cities/ny/via-quadronno",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 7,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1411,
@@ -8622,13 +9032,14 @@
     "resy_url": "https://resy.com/cities/ny/the-elk",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "10:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1412,
@@ -8643,13 +9054,14 @@
     "resy_url": "https://resy.com/cities/ny/nha-trang",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1413,
@@ -8664,13 +9076,14 @@
     "resy_url": "https://resy.com/cities/ny/shanghai-caf",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 30,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1414,
@@ -8685,13 +9098,14 @@
     "resy_url": "https://resy.com/cities/ny/mei-lai-wah",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 21,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1415,
@@ -8707,12 +9121,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1416,
@@ -8727,13 +9142,14 @@
     "resy_url": "https://resy.com/cities/ny/tertulia",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1417,
@@ -8748,13 +9164,14 @@
     "resy_url": "https://resy.com/cities/ny/almond",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1418,
@@ -8775,7 +9192,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1419,
@@ -8791,12 +9209,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "09:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1420,
@@ -8811,13 +9230,14 @@
     "resy_url": "https://resy.com/cities/ny/gaonnuri",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1421,
@@ -8832,13 +9252,14 @@
     "resy_url": "https://resy.com/cities/ny/jongro-bbq",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1422,
@@ -8853,13 +9274,14 @@
     "resy_url": "https://resy.com/cities/ny/keens-steakhouse",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1423,
@@ -8874,13 +9296,14 @@
     "resy_url": "https://resy.com/cities/ny/madangsui",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 28,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1424,
@@ -8895,13 +9318,14 @@
     "resy_url": "https://resy.com/cities/ny/hangawi",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1425,
@@ -8916,13 +9340,14 @@
     "resy_url": "https://resy.com/cities/ny/the-pomeroy",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1426,
@@ -8937,13 +9362,14 @@
     "resy_url": "https://resy.com/cities/ny/rahi",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 14,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1427,
@@ -8959,12 +9385,13 @@
     "images": null,
     "release": {
       "days_ahead": 7,
-      "release_time": "10:00",
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1428,
@@ -8979,13 +9406,14 @@
     "resy_url": "https://resy.com/cities/ny/ruby-s-cafe",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1429,
@@ -9000,13 +9428,14 @@
     "resy_url": "https://resy.com/cities/ny/milady-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 7,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 43
   },
   {
     "id": 1430,
@@ -9021,13 +9450,14 @@
     "resy_url": "https://resy.com/cities/ny/houseman",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1431,
@@ -9042,13 +9472,14 @@
     "resy_url": "https://resy.com/cities/ny/gjelina",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1432,
@@ -9063,13 +9494,14 @@
     "resy_url": "https://resy.com/cities/ny/endswell",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1433,
@@ -9084,13 +9516,14 @@
     "resy_url": "https://resy.com/cities/ny/mr-t-s",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "10:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1434,
@@ -9105,13 +9538,14 @@
     "resy_url": "https://resy.com/cities/ny/red-paper-clip",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1435,
@@ -9132,7 +9566,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1436,
@@ -9147,13 +9582,14 @@
     "resy_url": "https://resy.com/cities/ny/the-cabin-nyc",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 21,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1437,
@@ -9168,13 +9604,14 @@
     "resy_url": "https://resy.com/cities/ny/ancolie",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1438,
@@ -9189,13 +9626,14 @@
     "resy_url": "https://resy.com/cities/ny/little-owl",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1439,
@@ -9210,13 +9648,14 @@
     "resy_url": "https://resy.com/cities/ny/westville",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 21,
       "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1440,
@@ -9231,13 +9670,14 @@
     "resy_url": "https://resy.com/cities/ny/amy-ruth-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1441,
@@ -9252,13 +9692,14 @@
     "resy_url": "https://resy.com/cities/ny/extra-fancy",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1442,
@@ -9273,13 +9714,14 @@
     "resy_url": "https://resy.com/cities/ny/cho-dang-gol-2",
     "images": null,
     "release": {
-      "days_ahead": 28,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1443,
@@ -9294,13 +9736,14 @@
     "resy_url": "https://resy.com/cities/ny/gaia-italian-cafe",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "00:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1444,
@@ -9315,13 +9758,14 @@
     "resy_url": "https://resy.com/cities/ny/the-elk-coffee",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 30,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1445,
@@ -9336,13 +9780,14 @@
     "resy_url": "https://resy.com/cities/ny/root-bone-2",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1446,
@@ -9357,13 +9802,14 @@
     "resy_url": "https://resy.com/cities/ny/lighthouse",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 21,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1447,
@@ -9378,13 +9824,14 @@
     "resy_url": "https://resy.com/cities/ny/burger-barrel",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1448,
@@ -9399,13 +9846,14 @@
     "resy_url": "https://resy.com/cities/ny/uncle-ted-s",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "10:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1449,
@@ -9420,13 +9868,14 @@
     "resy_url": "https://resy.com/cities/ny/her-name-is-han-2",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1450,
@@ -9441,13 +9890,14 @@
     "resy_url": "https://resy.com/cities/ny/toloache",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 28,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1451,
@@ -9462,13 +9912,14 @@
     "resy_url": "https://resy.com/cities/ny/paowalla",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 21,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1452,
@@ -9484,12 +9935,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "12:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1453,
@@ -9504,13 +9956,14 @@
     "resy_url": "https://resy.com/cities/ny/cervo-s-wine-bar",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1454,
@@ -9525,13 +9978,14 @@
     "resy_url": "https://resy.com/cities/ny/lolo-s",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "12:00",
+      "days_ahead": 21,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1455,
@@ -9546,13 +10000,14 @@
     "resy_url": "https://resy.com/cities/ny/meadowsweet",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 30,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1456,
@@ -9567,13 +10022,14 @@
     "resy_url": "https://resy.com/cities/ny/kimura",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 28,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1457,
@@ -9589,12 +10045,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "11:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1458,
@@ -9609,13 +10066,14 @@
     "resy_url": "https://resy.com/cities/ny/sofreh",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1459,
@@ -9630,13 +10088,14 @@
     "resy_url": "https://resy.com/cities/ny/sweet-chick-les",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1460,
@@ -9657,7 +10116,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1461,
@@ -9673,12 +10133,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "10:00",
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1462,
@@ -9693,13 +10154,14 @@
     "resy_url": "https://resy.com/cities/ny/benemon",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 21,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1463,
@@ -9714,13 +10176,14 @@
     "resy_url": "https://resy.com/cities/ny/kubeh",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 30,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1464,
@@ -9735,13 +10198,14 @@
     "resy_url": "https://resy.com/cities/ny/the-spotted-pig-2",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1465,
@@ -9756,13 +10220,14 @@
     "resy_url": "https://resy.com/cities/ny/nene-s-taqueria",
     "images": null,
     "release": {
-      "days_ahead": 14,
+      "days_ahead": 28,
       "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1466,
@@ -9778,12 +10243,13 @@
     "images": null,
     "release": {
       "days_ahead": 14,
-      "release_time": "00:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 48
   },
   {
     "id": 1467,
@@ -9798,13 +10264,14 @@
     "resy_url": "https://resy.com/cities/ny/pig-beach",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1468,
@@ -9819,13 +10286,14 @@
     "resy_url": "https://resy.com/cities/ny/nai-tapas",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1469,
@@ -9840,13 +10308,14 @@
     "resy_url": "https://resy.com/cities/ny/sauce-pizzeria",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "12:00",
+      "days_ahead": 14,
+      "release_time": "00:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1470,
@@ -9861,13 +10330,14 @@
     "resy_url": "https://resy.com/cities/ny/barbalu",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "00:00",
+      "days_ahead": 14,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1471,
@@ -9882,13 +10352,14 @@
     "resy_url": "https://resy.com/cities/ny/comodo",
     "images": null,
     "release": {
-      "days_ahead": 28,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1472,
@@ -9903,13 +10374,14 @@
     "resy_url": "https://resy.com/cities/ny/naya-express",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1473,
@@ -9925,12 +10397,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "10:00",
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1474,
@@ -9945,13 +10418,14 @@
     "resy_url": "https://resy.com/cities/ny/bar-goto",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "00:00",
+      "days_ahead": 30,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1475,
@@ -9966,13 +10440,14 @@
     "resy_url": "https://resy.com/cities/ny/cafe-katja",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1476,
@@ -9987,13 +10462,14 @@
     "resy_url": "https://resy.com/cities/ny/spicy-village",
     "images": null,
     "release": {
-      "days_ahead": 21,
+      "days_ahead": 7,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1477,
@@ -10008,13 +10484,14 @@
     "resy_url": "https://resy.com/cities/ny/cafe-himalaya",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1478,
@@ -10029,13 +10506,14 @@
     "resy_url": "https://resy.com/cities/ny/sola-pasta-bar",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "10:00",
+      "days_ahead": 30,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1479,
@@ -10050,13 +10528,14 @@
     "resy_url": "https://resy.com/cities/ny/m-l-project",
     "images": null,
     "release": {
-      "days_ahead": 7,
+      "days_ahead": 14,
       "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1480,
@@ -10071,13 +10550,14 @@
     "resy_url": "https://resy.com/cities/ny/win-son",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1481,
@@ -10092,13 +10572,14 @@
     "resy_url": "https://resy.com/cities/ny/win-son-bakery",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "10:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1482,
@@ -10119,7 +10600,8 @@
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1483,
@@ -10134,13 +10616,14 @@
     "resy_url": "https://resy.com/cities/ny/han-bat",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "11:00",
+      "days_ahead": 7,
+      "release_time": "09:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1484,
@@ -10155,13 +10638,14 @@
     "resy_url": "https://resy.com/cities/ny/osamil",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "12:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1485,
@@ -10176,13 +10660,14 @@
     "resy_url": "https://resy.com/cities/ny/atomix-dining",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "09:00",
+      "days_ahead": 7,
+      "release_time": "12:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 53
   },
   {
     "id": 1486,
@@ -10197,13 +10682,14 @@
     "resy_url": "https://resy.com/cities/ny/the-smile",
     "images": null,
     "release": {
-      "days_ahead": 30,
-      "release_time": "09:00",
+      "days_ahead": 28,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 44
   },
   {
     "id": 1487,
@@ -10218,13 +10704,14 @@
     "resy_url": "https://resy.com/cities/ny/rosie-s",
     "images": null,
     "release": {
-      "days_ahead": 14,
-      "release_time": "11:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1488,
@@ -10240,12 +10727,13 @@
     "images": null,
     "release": {
       "days_ahead": 30,
-      "release_time": "11:00",
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   },
   {
     "id": 1489,
@@ -10260,13 +10748,14 @@
     "resy_url": "https://resy.com/cities/ny/gem-wine",
     "images": null,
     "release": {
-      "days_ahead": 7,
-      "release_time": "09:00",
+      "days_ahead": 30,
+      "release_time": "10:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 46
   },
   {
     "id": 1490,
@@ -10281,12 +10770,13 @@
     "resy_url": "https://resy.com/cities/ny/cho-cho-san",
     "images": null,
     "release": {
-      "days_ahead": 21,
-      "release_time": "09:00",
+      "days_ahead": 14,
+      "release_time": "11:00",
       "timezone": "America/New_York",
       "source": "default"
     },
     "next_release": null,
-    "detail_fetched": false
+    "detail_fetched": false,
+    "popularity": 45
   }
 ]

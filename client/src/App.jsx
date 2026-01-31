@@ -379,6 +379,7 @@ function RestaurantCard({ restaurant, now, isSelected, onSelect, onFocusMap, sel
           <span>{restaurant.neighborhood}</span>
           <span>{restaurant.cuisine}</span>
           <span>{priceDisplay(restaurant.price_range)}</span>
+          {restaurant.popularity >= 75 && <span className={`popularity-badge ${restaurant.popularity >= 90 ? "hot" : "popular"}`}>{restaurant.popularity >= 90 ? "Hot" : "Popular"}</span>}
           <span>{sourceBadge(restaurant.release?.source)}</span>
         </div>
         <div className="card-meta" style={{ marginTop: 4 }}>
@@ -405,7 +406,7 @@ function RestaurantCard({ restaurant, now, isSelected, onSelect, onFocusMap, sel
 
 // --- Trending Panel ---
 function TrendingPanel({ restaurants, now }) {
-  const top5 = useMemo(() => [...restaurants].sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, 5), [restaurants]);
+  const top5 = useMemo(() => [...restaurants].sort((a, b) => (b.popularity || 0) - (a.popularity || 0) || (b.rating || 0) - (a.rating || 0)).slice(0, 5), [restaurants]);
   if (top5.length === 0) return null;
 
   return (
@@ -521,6 +522,7 @@ export default function App() {
 
     switch (sortBy) {
       case "name": list.sort((a, b) => a.name.localeCompare(b.name)); break;
+      case "popularity": list.sort((a, b) => (b.popularity || 0) - (a.popularity || 0)); break;
       case "price_asc": list.sort((a, b) => (a.price_range || 0) - (b.price_range || 0)); break;
       case "price_desc": list.sort((a, b) => (b.price_range || 0) - (a.price_range || 0)); break;
       default: list.sort((a, b) => new Date(a.next_release) - new Date(b.next_release));
@@ -591,6 +593,7 @@ export default function App() {
         </select>
         <select className="filter-select" value={sortBy} onChange={(e) => setSortBy(e.target.value)}>
           <option value="release_time">Sort: Next Release</option>
+          <option value="popularity">Sort: Most Popular</option>
           <option value="name">Sort: Name A-Z</option>
           <option value="price_asc">Sort: Price Low-High</option>
           <option value="price_desc">Sort: Price High-Low</option>
