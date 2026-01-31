@@ -550,7 +550,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="header">
-        <h1><span>Caz</span> &mdash; Resy Release Tracker</h1>
+        <h1><span>ResyRelease</span></h1>
         <p className="header-sub">Reservation release times for top restaurants in downtown Manhattan (south of 34th St)</p>
         <div className="header-actions">
           {selectedIds.size > 0 && (
