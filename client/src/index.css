@@ -104,13 +104,21 @@ body {
 }
 
 .btn-gcal {
-  display: inline-block;
-  margin-top: 8px;
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px 12px;
   background: var(--blue);
   color: white;
-  border-color: var(--blue);
+  border: 1px solid var(--blue);
+  border-radius: var(--radius);
   text-decoration: none;
   text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: visible;
 }
 
 .btn-gcal:hover {
@@ -691,6 +699,7 @@ body {
   border-radius: var(--radius);
   font-size: 13px;
   line-height: 1.6;
+  overflow: visible;
 }
 
 .quickbook-preview.future {
