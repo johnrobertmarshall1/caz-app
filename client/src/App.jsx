@@ -281,6 +281,24 @@ function QuickBookPanel({ allRestaurants, now, onFocusMap }) {
                   Countdown: <strong>{formatCountdown(releaseInfo.msUntil)}</strong>
                 </span>
               )}
+              {(() => {
+                const start = new Date(releaseInfo.releaseDate);
+                const end = new Date(start);
+                end.setMinutes(end.getMinutes() + 15);
+                const fmt = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+                const deepLink = resyDeepLink(selectedRestaurant, new Date(date), seats);
+                const title = encodeURIComponent(`Book ${selectedRestaurant.name} - Resy Releases`);
+                const details = encodeURIComponent(
+                  `Reservations for ${selectedRestaurant.name} on ${date} open now!\n\nBook here: ${deepLink}\n\nParty size: ${seats}\nDesired time: ${time}`
+                );
+                const location = encodeURIComponent(selectedRestaurant.address || "");
+                const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${fmt(start)}/${fmt(end)}&details=${details}&location=${location}&sf=true`;
+                return (
+                  <a className="btn btn-gcal" href={gcalUrl} target="_blank" rel="noopener noreferrer">
+                    Add Release to Google Calendar
+                  </a>
+                );
+              })()}
             </div>
           )}
 

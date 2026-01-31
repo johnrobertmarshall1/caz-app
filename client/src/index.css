@@ -103,6 +103,20 @@ body {
   background: #404040;
 }
 
+.btn-gcal {
+  display: inline-block;
+  margin-top: 8px;
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue);
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-gcal:hover {
+  background: #1d4ed8;
+}
+
 .btn-accent {
   background: var(--accent);
   color: white;
